@@ -1,3 +1,91 @@
+Device: cpu
+
+شروع آموزش Actor-Critic با PyTorch...
+Episode    1 | Reward:   32.0 | Average:   32.0
+Episode   10 | Reward:   22.0 | Average:   21.4
+Episode   20 | Reward:    9.0 | Average:   17.2
+Episode   30 | Reward:   21.0 | Average:   18.3
+Episode   40 | Reward:   50.0 | Average:   21.0
+Episode   50 | Reward:   12.0 | Average:   20.8
+Episode   60 | Reward:   14.0 | Average:   21.4
+Episode   70 | Reward:   14.0 | Average:   21.4
+Episode   80 | Reward:   22.0 | Average:   22.0
+Episode   90 | Reward:   49.0 | Average:   23.0
+Episode  100 | Reward:   52.0 | Average:   24.9
+Episode  110 | Reward:   11.0 | Average:   26.1
+Episode  120 | Reward:   93.0 | Average:   30.6
+Episode  130 | Reward:   27.0 | Average:   32.8
+Episode  140 | Reward:   43.0 | Average:   35.1
+Episode  150 | Reward:   43.0 | Average:   38.6
+Episode  160 | Reward:   84.0 | Average:   41.4
+Episode  170 | Reward:  152.0 | Average:   46.6
+Episode  180 | Reward:   36.0 | Average:   50.4
+Episode  190 | Reward:   93.0 | Average:   54.3
+Episode  200 | Reward:   91.0 | Average:   59.1
+Episode  210 | Reward:   61.0 | Average:   61.8
+Episode  220 | Reward:  172.0 | Average:   64.5
+Episode  230 | Reward:   22.0 | Average:   71.1
+Episode  240 | Reward:  147.0 | Average:   80.8
+Episode  250 | Reward:   83.0 | Average:   84.5
+Episode  260 | Reward:  143.0 | Average:   89.7
+Episode  270 | Reward:   45.0 | Average:   95.2
+Episode  280 | Reward:  110.0 | Average:  102.8
+Episode  290 | Reward:   83.0 | Average:  108.8
+Episode  300 | Reward:  118.0 | Average:  112.3
+Episode  310 | Reward:  127.0 | Average:  121.8
+Episode  320 | Reward:   52.0 | Average:  129.9
+Episode  330 | Reward:  168.0 | Average:  138.8
+Episode  340 | Reward:  114.0 | Average:  139.3
+Episode  350 | Reward:  211.0 | Average:  153.7
+Episode  360 | Reward:  141.0 | Average:  161.3
+Episode  370 | Reward:  417.0 | Average:  169.8
+Episode  380 | Reward:  288.0 | Average:  174.7
+Episode  390 | Reward:  237.0 | Average:  182.2
+Episode  400 | Reward:  230.0 | Average:  193.4
+Episode  410 | Reward:  142.0 | Average:  202.6
+Episode  420 | Reward:  327.0 | Average:  209.7
+Episode  430 | Reward:  296.0 | Average:  215.8
+Episode  440 | Reward:  236.0 | Average:  229.5
+Episode  450 | Reward:  472.0 | Average:  238.9
+Episode  460 | Reward:  372.0 | Average:  259.1
+Episode  470 | Reward:  238.0 | Average:  270.9
+Episode  480 | Reward:  228.0 | Average:  283.5
+Episode  490 | Reward:  470.0 | Average:  292.8
+Episode  500 | Reward:  214.0 | Average:  294.8
+Episode  510 | Reward:  430.0 | Average:  297.8
+Episode  520 | Reward:  489.0 | Average:  317.0
+Episode  530 | Reward:  500.0 | Average:  330.1
+Episode  540 | Reward:  333.0 | Average:  333.0
+Episode  550 | Reward:  463.0 | Average:  335.8
+Episode  560 | Reward:  293.0 | Average:  333.2
+Episode  570 | Reward:  500.0 | Average:  337.5
+Episode  580 | Reward:  500.0 | Average:  346.5
+Episode  590 | Reward:  500.0 | Average:  363.1
+Episode  600 | Reward:  340.0 | Average:  382.8
+Episode  610 | Reward:  380.0 | Average:  400.4
+Episode  620 | Reward:  405.0 | Average:  405.8
+Episode  630 | Reward:  367.0 | Average:  415.2
+Episode  640 | Reward:  329.0 | Average:  428.6
+Episode  650 | Reward:  133.0 | Average:  427.4
+Episode  660 | Reward:  317.0 | Average:  427.2
+Episode  670 | Reward:  251.0 | Average:  428.9
+Episode  680 | Reward:  500.0 | Average:  438.4
+Episode  690 | Reward:  500.0 | Average:  438.2
+Episode  700 | Reward:  416.0 | Average:  436.1
+Episode  710 | Reward:  296.0 | Average:  432.1
+Episode  720 | Reward:  409.0 | Average:  423.3
+Episode  730 | Reward:  500.0 | Average:  424.8
+Episode  740 | Reward:  310.0 | Average:  427.6
+Episode  750 | Reward:  500.0 | Average:  439.6
+Episode  760 | Reward:  500.0 | Average:  451.5
+Episode  770 | Reward:  500.0 | Average:  462.2
+Episode  780 | Reward:  500.0 | Average:  462.2
+Episode  790 | Reward:  500.0 | Average:  465.0
+Episode  800 | Reward:  452.0 | Average:  470.1
+Episode  810 | Reward:  500.0 | Average:  472.7
+
+محیط در اپیزود 814 حل شد؛ میانگین پاداش: 475.95
+
 GIF ذخیره شد: cartpole_trained.gif
 تعداد فریم‌ها: 126 | امتیاز اپیزود: 500.0
 
